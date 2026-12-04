@@ -141,7 +141,7 @@
         if(hit) shown++;
       });
       var cnt=box.querySelector("[data-count]");
-      if(cnt) cnt.textContent=shown+" breeds";
+      if(cnt) cnt.textContent=shown+(shown===1?" breed":" breeds");
     }
     if(input) input.addEventListener("input",apply);
     if(sel) sel.addEventListener("change",apply);
