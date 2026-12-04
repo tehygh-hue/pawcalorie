@@ -94,6 +94,7 @@ ul.clean li{margin:.3em 0}
 .gear b{font-size:15px;line-height:1.35}
 .gear .why{font-size:13px;color:var(--muted);line-height:1.45}
 .gear .price{font-size:15px;font-weight:700;margin-top:2px}
+.gear .pl{font-size:12px;font-weight:500;color:var(--muted)}
 .gear .now{display:block;font-size:12.5px;font-weight:600;color:var(--warm)}
 .gear .meta{font-size:12.5px;color:var(--muted)}
 .gear .cta{font-size:13px;font-weight:650;color:var(--accent);margin-top:2px}
