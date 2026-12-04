@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dog Age Calculator: Dog Years to Human Years (Size-Adjusted)</title>
+<meta name="description" content="Convert dog years to human years with the AKC/AVMA size-adjusted chart: separate curves for small, medium, large and giant breeds, plus life-stage feeding notes.">
+<link rel="canonical" href="https://tehygh-hue.github.io/pawcalorie/calculators/dog-age.html">
+<meta name="theme-color" content="#0f6b4f">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PawCalorie">
+<meta property="og:title" content="Dog Age Calculator: Dog Years to Human Years (Size-Adjusted)">
+<meta property="og:description" content="Convert dog years to human years with the AKC/AVMA size-adjusted chart: separate curves for small, medium, large and giant breeds, plus life-stage feeding notes.">
+<meta property="og:url" content="https://tehygh-hue.github.io/pawcalorie/calculators/dog-age.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Dog Age Calculator: Dog Years to Human Years (Size-Adjusted)">
+<meta name="twitter:description" content="Convert dog years to human years with the AKC/AVMA size-adjusted chart: separate curves for small, medium, large and giant breeds, plus life-stage feeding notes.">
+<link rel="icon" href="/pawcalorie/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/pawcalorie/assets/style.css">
+<!-- Google AdSense: replace ca-pub-0000000000000000 with your publisher ID and uncomment.
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-0000000000000000" crossorigin="anonymous"></script>
+-->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do you calculate dog years?","acceptedAnswer":{"@type":"Answer","text":"The first year of a dog's life counts as about 15 human years and the second as about 9 more, so a 2-year-old dog is roughly 24 in human terms. After that each dog year adds about 4 human years for small breeds, 5 for medium, 6 for large and 7 for giant breeds."}},{"@type":"Question","name":"Why is multiply by 7 wrong?","acceptedAnswer":{"@type":"Answer","text":"Because dogs do not age in a straight line. They mature very fast in the first two years and then slow down, and a Chihuahua and a Great Dane of the same age are at very different life stages. The size-adjusted chart reflects that; 7x does not."}},{"@type":"Question","name":"Is the DNA formula better?","acceptedAnswer":{"@type":"Answer","text":"The UCSD formula (human age = 16 x ln(dog age) + 31) was derived from Labrador Retrievers and fits that breed well, but it gives negative numbers for young puppies and does not account for breed size. For a general estimate, the AKC/AVMA chart is more practical."}},{"@type":"Question","name":"When is a dog a senior?","acceptedAnswer":{"@type":"Answer","text":"Roughly 7 years for large and giant breeds, 8-10 for medium, and 10-12 for small breeds. Senior dogs need fewer calories, more frequent check-ups and screening for dental disease, arthritis, kidney disease and heart disease."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Dog Age Calculator","url":"https://tehygh-hue.github.io/pawcalorie/calculators/dog-age.html","applicationCategory":"UtilityApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="/pawcalorie/"><span class="mark" aria-hidden="true">&#9679;</span>PawCalorie</a>
+    <nav class="top" aria-label="Main">
+      <a href="/pawcalorie/breeds/">All breeds</a><a href="/pawcalorie/calculators/" aria-current="page">Calculators</a><a href="/pawcalorie/about.html">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/pawcalorie/">Home</a> &rsaquo; <a href="/pawcalorie/calculators/">Calculators</a> &rsaquo; Dog age</nav><h1>Dog age calculator</h1>
+<p class="lede">A 5-year-old Chihuahua and a 5-year-old Great Dane are not the same age in human terms - one is middle-aged, the other is a senior.
+This calculator follows the size-adjusted AKC chart based on AVMA guidance.</p><div class="ad" data-ad-slot="tool-top" role="complementary" aria-label="Advertisement"><span>Advertisement</span></div><form class="calc card" id="ageCalc">
+  <div class="row">
+    <div>
+      <label for="ag_y">Age in years</label>
+      <input id="ag_y" type="number" min="0.1" max="30" step="0.5" value="3" inputmode="decimal">
+    </div>
+    <div>
+      <label for="ag_species">Species</label>
+      <select id="ag_species"><option value="dog" selected>Dog</option><option value="cat">Cat</option></select>
+    </div>
+  </div>
+  <div>
+    <label for="ag_w">Adult weight (for the dog size band)</label>
+    <div class="field-split">
+      <input id="ag_w" type="number" min="0.5" max="120" step="0.1" value="10" inputmode="decimal">
+      <select id="ag_unit" aria-label="Weight unit"><option value="kg" selected>kg</option><option value="lb">lb</option></select>
+    </div>
+    <p class="hint">Small dogs age more slowly than giant breeds after the second year.</p>
+  </div>
+  <div class="out" id="ag_out">
+    <div class="big" id="ag_human">-</div>
+    <p class="note" id="ag_stage" style="margin:2px 0 10px">-</p>
+    <p class="note" id="ag_note"></p>
+  </div>
+</form><h2>Dog years to human years chart</h2>
+
+<div class="tablewrap"><table>
+<thead><tr><th>Dog age</th><th>Small<br>&le;20 lb (9 kg)</th><th>Medium<br>21-50 lb</th><th>Large<br>51-100 lb</th><th>Giant<br>&gt;100 lb</th></tr></thead>
+<tbody>
+<tr><td>1 yr</td><td>15</td><td>15</td><td>15</td><td>12</td></tr>
+<tr><td>2 yr</td><td>24</td><td>24</td><td>24</td><td>22</td></tr>
+<tr><td>3 yr</td><td>28</td><td>29</td><td>30</td><td>29</td></tr>
+<tr><td>4 yr</td><td>32</td><td>34</td><td>36</td><td>36</td></tr>
+<tr><td>5 yr</td><td>36</td><td>39</td><td>42</td><td>43</td></tr>
+<tr><td>6 yr</td><td>40</td><td>44</td><td>48</td><td>50</td></tr>
+<tr><td>7 yr</td><td>44</td><td>49</td><td>54</td><td>57</td></tr>
+<tr><td>8 yr</td><td>48</td><td>54</td><td>60</td><td>64</td></tr>
+<tr><td>9 yr</td><td>52</td><td>59</td><td>66</td><td>71</td></tr>
+<tr><td>10 yr</td><td>56</td><td>64</td><td>72</td><td>78</td></tr>
+<tr><td>11 yr</td><td>60</td><td>69</td><td>78</td><td>85</td></tr>
+<tr><td>12 yr</td><td>64</td><td>74</td><td>84</td><td>92</td></tr>
+<tr><td>13 yr</td><td>68</td><td>79</td><td>90</td><td>99</td></tr>
+<tr><td>14 yr</td><td>72</td><td>84</td><td>96</td><td>106</td></tr>
+<tr><td>15 yr</td><td>76</td><td>89</td><td>102</td><td>113</td></tr>
+<tr><td>16 yr</td><td>80</td><td>94</td><td>108</td><td>120</td></tr>
+</tbody></table></div>
+
+<p class="note">Values follow the AKC/AVMA size-adjusted method (year 1 approx. 15 human years, year 2 approx. 24, then about +4/+5/+6/+7 per year for small/medium/large/giant). Published charts vary by a year or two.</p>
+<h2>What each life stage means for feeding</h2>
+<p>Growth, adulthood and seniority change calorie needs more than any other factor. Puppies need 2-3 times their resting requirement (about 1.3-1.9 times adult maintenance per kilogram) while they grow;
+adults settle at about 1.6 x RER when neutered; seniors typically need 10-20% less than they did at five, and often more protein, not less.
+Re-check the calorie target at every birthday and after neutering, because appetite does not drop with the requirement.</p>
+<h2>Frequently asked questions</h2>
+<div class="faq"><details open><summary>How do you calculate dog years?</summary><div class="a">The first year of a dog's life counts as about 15 human years and the second as about 9 more, so a 2-year-old dog is roughly 24 in human terms. After that each dog year adds about 4 human years for small breeds, 5 for medium, 6 for large and 7 for giant breeds.</div></details><details><summary>Why is multiply by 7 wrong?</summary><div class="a">Because dogs do not age in a straight line. They mature very fast in the first two years and then slow down, and a Chihuahua and a Great Dane of the same age are at very different life stages. The size-adjusted chart reflects that; 7x does not.</div></details><details><summary>Is the DNA formula better?</summary><div class="a">The UCSD formula (human age = 16 x ln(dog age) + 31) was derived from Labrador Retrievers and fits that breed well, but it gives negative numbers for young puppies and does not account for breed size. For a general estimate, the AKC/AVMA chart is more practical.</div></details><details><summary>When is a dog a senior?</summary><div class="a">Roughly 7 years for large and giant breeds, 8-10 for medium, and 10-12 for small breeds. Senior dogs need fewer calories, more frequent check-ups and screening for dental disease, arthritis, kidney disease and heart disease.</div></details></div>
+</div></main>
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <b>PawCalorie</b>
+        <p class="note">Calorie, feeding and safety calculators for dogs and cats. Free tools built on published veterinary formulas and breed standards.</p>
+        <p class="note"><strong>Not veterinary advice.</strong> Estimates only - your vet knows your animal. If a pet may have eaten chocolate or another toxin, call your vet or a pet poison helpline immediately.</p>
+      </div>
+      <div>
+        <b>Calculators</b>
+        <p class="note"><a href="/pawcalorie/calculators/chocolate-toxicity.html">Chocolate toxicity</a><br>
+        <a href="/pawcalorie/calculators/dog-age.html">Dog age in human years</a><br>
+        <a href="/pawcalorie/calculators/cat-age.html">Cat age in human years</a><br>
+        <a href="/pawcalorie/calculators/food-portion.html">Daily food portion</a></p>
+      </div>
+      <div>
+        <b>Site</b>
+        <p class="note"><a href="/pawcalorie/breeds/">All breeds</a><br>
+        <a href="/pawcalorie/about.html">About &amp; sources</a><br>
+        <a href="/pawcalorie/privacy.html">Privacy &amp; cookies</a><br>
+        <a href="/pawcalorie/contact.html">Contact</a></p>
+      </div>
+    </div>
+    <p class="note" style="margin-top:22px">&copy; 2026 PawCalorie. Independent pet nutrition tools. Some links may be affiliate links.</p>
+  </div>
+</footer>
+<script src="/pawcalorie/assets/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cat Age Calculator: Cat Years to Human Years &amp; Life Stage</title>
+<meta name="description" content="Convert cat years to human years with the standard veterinary curve, plus life stages from kitten to super-senior and what changes in feeding at each stage.">
+<link rel="canonical" href="https://tehygh-hue.github.io/pawcalorie/calculators/cat-age.html">
+<meta name="theme-color" content="#0f6b4f">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PawCalorie">
+<meta property="og:title" content="Cat Age Calculator: Cat Years to Human Years &amp; Life Stage">
+<meta property="og:description" content="Convert cat years to human years with the standard veterinary curve, plus life stages from kitten to super-senior and what changes in feeding at each stage.">
+<meta property="og:url" content="https://tehygh-hue.github.io/pawcalorie/calculators/cat-age.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Cat Age Calculator: Cat Years to Human Years &amp; Life Stage">
+<meta name="twitter:description" content="Convert cat years to human years with the standard veterinary curve, plus life stages from kitten to super-senior and what changes in feeding at each stage.">
+<link rel="icon" href="/pawcalorie/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/pawcalorie/assets/style.css">
+<!-- Google AdSense: replace ca-pub-0000000000000000 with your publisher ID and uncomment.
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-0000000000000000" crossorigin="anonymous"></script>
+-->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How old is my cat in human years?","acceptedAnswer":{"@type":"Answer","text":"A 1-year-old cat is about 15 in human years, a 2-year-old about 24, and each year after that adds roughly 4. So a 10-year-old cat is about 56 and a 15-year-old about 76."}},{"@type":"Question","name":"When does a cat become a senior?","acceptedAnswer":{"@type":"Answer","text":"Around 11 years old, with 'mature' starting near 7. Senior cats need more frequent vet visits - at least twice a year - because kidney disease, hyperthyroidism and dental disease are common and easy to miss."}},{"@type":"Question","name":"Do indoor cats live longer?","acceptedAnswer":{"@type":"Answer","text":"Indoor cats typically live 13-17 years versus much shorter lives for outdoor cats, mostly because of traffic, fights and infectious disease. Indoor life does raise the risk of obesity, so play and measured meals matter more."}},{"@type":"Question","name":"How many calories does an indoor cat need?","acceptedAnswer":{"@type":"Answer","text":"About 1.2 x RER for a neutered indoor adult, which is roughly 200-260 kcal for a 4-5 kg cat. Free-feeding is the usual cause of feline obesity."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Cat Age Calculator","url":"https://tehygh-hue.github.io/pawcalorie/calculators/cat-age.html","applicationCategory":"UtilityApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="/pawcalorie/"><span class="mark" aria-hidden="true">&#9679;</span>PawCalorie</a>
+    <nav class="top" aria-label="Main">
+      <a href="/pawcalorie/breeds/">All breeds</a><a href="/pawcalorie/calculators/" aria-current="page">Calculators</a><a href="/pawcalorie/about.html">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="/pawcalorie/">Home</a> &rsaquo; <a href="/pawcalorie/calculators/">Calculators</a> &rsaquo; Cat age</nav><h1>Cat age calculator</h1>
+<p class="lede">Cats age fast at first and then steadily: 15 human years in the first year, 24 by the second, and about 4 per year after that.</p><div class="ad" data-ad-slot="tool-top" role="complementary" aria-label="Advertisement"><span>Advertisement</span></div><form class="calc card" id="ageCalc">
+  <div class="row">
+    <div>
+      <label for="ag_y">Age in years</label>
+      <input id="ag_y" type="number" min="0.1" max="30" step="0.5" value="3" inputmode="decimal">
+    </div>
+    <div>
+      <label for="ag_species">Species</label>
+      <select id="ag_species"><option value="dog">Dog</option><option value="cat" selected>Cat</option></select>
+    </div>
+  </div>
+  <div>
+    <label for="ag_w">Adult weight (for the dog size band)</label>
+    <div class="field-split">
+      <input id="ag_w" type="number" min="0.5" max="120" step="0.1" value="10" inputmode="decimal">
+      <select id="ag_unit" aria-label="Weight unit"><option value="kg" selected>kg</option><option value="lb">lb</option></select>
+    </div>
+    <p class="hint">Small dogs age more slowly than giant breeds after the second year.</p>
+  </div>
+  <div class="out" id="ag_out">
+    <div class="big" id="ag_human">-</div>
+    <p class="note" id="ag_stage" style="margin:2px 0 10px">-</p>
+    <p class="note" id="ag_note"></p>
+  </div>
+</form><h2>Cat years to human years</h2>
+
+<div class="tablewrap"><table>
+<thead><tr><th>Cat age</th><th>Human age</th><th>Life stage</th></tr></thead>
+<tbody>
+<tr><td>1 yr</td><td>15</td><td>Kitten</td></tr>
+<tr><td>2 yr</td><td>24</td><td>Junior</td></tr>
+<tr><td>3 yr</td><td>28</td><td>Adult</td></tr>
+<tr><td>5 yr</td><td>36</td><td>Adult</td></tr>
+<tr><td>7 yr</td><td>44</td><td>Mature</td></tr>
+<tr><td>10 yr</td><td>56</td><td>Senior</td></tr>
+<tr><td>12 yr</td><td>64</td><td>Senior</td></tr>
+<tr><td>15 yr</td><td>76</td><td>Super-senior</td></tr>
+<tr><td>18 yr</td><td>88</td><td>Super-senior</td></tr>
+</tbody></table></div>
+
+<h2>Feeding by life stage</h2>
+<p>Kittens need about 2.5 x RER; a neutered indoor adult about 1.2 x RER; a senior about 1.1 x RER. Cats are obligate carnivores, so the
+protein level matters as much as the calorie count, and sudden reductions in food intake can be dangerous - a cat that stops eating for 48 hours
+needs veterinary attention because of hepatic lipidosis risk.</p>
+<h2>Frequently asked questions</h2>
+<div class="faq"><details open><summary>How old is my cat in human years?</summary><div class="a">A 1-year-old cat is about 15 in human years, a 2-year-old about 24, and each year after that adds roughly 4. So a 10-year-old cat is about 56 and a 15-year-old about 76.</div></details><details><summary>When does a cat become a senior?</summary><div class="a">Around 11 years old, with 'mature' starting near 7. Senior cats need more frequent vet visits - at least twice a year - because kidney disease, hyperthyroidism and dental disease are common and easy to miss.</div></details><details><summary>Do indoor cats live longer?</summary><div class="a">Indoor cats typically live 13-17 years versus much shorter lives for outdoor cats, mostly because of traffic, fights and infectious disease. Indoor life does raise the risk of obesity, so play and measured meals matter more.</div></details><details><summary>How many calories does an indoor cat need?</summary><div class="a">About 1.2 x RER for a neutered indoor adult, which is roughly 200-260 kcal for a 4-5 kg cat. Free-feeding is the usual cause of feline obesity.</div></details></div>
+</div></main>
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <b>PawCalorie</b>
+        <p class="note">Calorie, feeding and safety calculators for dogs and cats. Free tools built on published veterinary formulas and breed standards.</p>
+        <p class="note"><strong>Not veterinary advice.</strong> Estimates only - your vet knows your animal. If a pet may have eaten chocolate or another toxin, call your vet or a pet poison helpline immediately.</p>
+      </div>
+      <div>
+        <b>Calculators</b>
+        <p class="note"><a href="/pawcalorie/calculators/chocolate-toxicity.html">Chocolate toxicity</a><br>
+        <a href="/pawcalorie/calculators/dog-age.html">Dog age in human years</a><br>
+        <a href="/pawcalorie/calculators/cat-age.html">Cat age in human years</a><br>
+        <a href="/pawcalorie/calculators/food-portion.html">Daily food portion</a></p>
+      </div>
+      <div>
+        <b>Site</b>
+        <p class="note"><a href="/pawcalorie/breeds/">All breeds</a><br>
+        <a href="/pawcalorie/about.html">About &amp; sources</a><br>
+        <a href="/pawcalorie/privacy.html">Privacy &amp; cookies</a><br>
+        <a href="/pawcalorie/contact.html">Contact</a></p>
+      </div>
+    </div>
+    <p class="note" style="margin-top:22px">&copy; 2026 PawCalorie. Independent pet nutrition tools. Some links may be affiliate links.</p>
+  </div>
+</footer>
+<script src="/pawcalorie/assets/app.js" defer></script>
+</body>
+</html>

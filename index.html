@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pet Calorie Calculator: Dogs, Cats, Feeding &amp; Chocolate</title>
+<meta name="description" content="Free pet calculators: daily calories and food portions for dogs and cats, chocolate toxicity by weight, and age in human years. 53 breed pages, no sign-up.">
+<link rel="canonical" href="https://tehygh-hue.github.io/pawcalorie/">
+<meta name="theme-color" content="#0f6b4f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PawCalorie">
+<meta property="og:title" content="Pet Calorie Calculator: Dogs, Cats, Feeding &amp; Chocolate">
+<meta property="og:description" content="Free pet calculators: daily calories and food portions for dogs and cats, chocolate toxicity by weight, and age in human years. 53 breed pages, no sign-up.">
+<meta property="og:url" content="https://tehygh-hue.github.io/pawcalorie/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Pet Calorie Calculator: Dogs, Cats, Feeding &amp; Chocolate">
+<meta name="twitter:description" content="Free pet calculators: daily calories and food portions for dogs and cats, chocolate toxicity by weight, and age in human years. 53 breed pages, no sign-up.">
+<link rel="icon" href="/pawcalorie/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/pawcalorie/assets/style.css">
+<!-- Google AdSense: replace ca-pub-0000000000000000 with your publisher ID and uncomment.
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-0000000000000000" crossorigin="anonymous"></script>
+-->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"PawCalorie","url":"https://tehygh-hue.github.io/pawcalorie","description":"Free pet calculators: daily calories and food portions for dogs and cats, chocolate toxicity by weight, and age in human years. 53 breed pages, no sign-up.","inLanguage":"en"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"PawCalorie","url":"https://tehygh-hue.github.io/pawcalorie","email":"hello@pawcalorie.com"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How many calories should my dog eat?","acceptedAnswer":{"@type":"Answer","text":"Use RER = 70 x body weight in kg^0.75, then multiply by a life-stage factor: about 1.2 for an inactive or overweight-prone dog, 1.6 for a neutered adult, 1.8 for an intact adult, 2.0-3.0 for working dogs, 0.8 for weight loss. A 20 kg neutered dog therefore needs roughly 1,060 kcal a day. The calculator above does it for your exact weight."}},{"@type":"Question","name":"How do I measure food without a scale?","acceptedAnswer":{"@type":"Answer","text":"You can use cups, but a kitchen scale is much more consistent: one cup of dry food can weigh anywhere from 90 to 130 g depending on the kibble, which is a 30% error in calories. Weigh the first few portions to calibrate your scoop, then use the scoop."}},{"@type":"Question","name":"How much chocolate is toxic to a dog?","acceptedAnswer":{"@type":"Answer","text":"Mild signs begin near 20 mg of methylxanthines per kg of body weight - about 9 g of milk chocolate per kg, or 3.7 g of dark chocolate per kg. Seizures become a risk at 60 mg/kg. A 5 kg dog is in trouble after about 18 g of dark chocolate; a 30 kg dog needs roughly 110 g."}},{"@type":"Question","name":"Is the 7 dog years rule true?","acceptedAnswer":{"@type":"Answer","text":"No. Dogs age fastest in their first two years (about 15 and then 24 human years), and after that small breeds add about 4 years per calendar year while giant breeds add about 7. The size-adjusted AKC/AVMA chart on the dog age page is the current standard."}},{"@type":"Question","name":"Are these calculators veterinary advice?","acceptedAnswer":{"@type":"Answer","text":"No. They implement published formulas and breed standards and are a starting point for portioning. Your vet can assess body condition, health conditions and diet choice. Never delay a call to a vet or poison hotline because of a number from a website."}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="/pawcalorie/"><span class="mark" aria-hidden="true">&#9679;</span>PawCalorie</a>
+    <nav class="top" aria-label="Main">
+      <a href="/pawcalorie/breeds/">All breeds</a><a href="/pawcalorie/calculators/">Calculators</a><a href="/pawcalorie/about.html">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap"><section class="hero">
+<h1>How much should your pet actually eat?</h1>
+<p class="lede">Pick a breed or type in a weight. You get a daily calorie target, the same number in grams and cups,
+a chocolate-toxicity check, and a human-age estimate - all from published veterinary formulas, no sign-up.</p>
+</section><div class="ad" data-ad-slot="home-top" role="complementary" aria-label="Advertisement"><span>Advertisement</span></div><section class="card">
+<h2 style="margin-top:0">Quick calorie calculator</h2>
+<form class="calc card" id="calorieCalc" data-species="dog" data-breed-min="" data-breed-max="">
+  <div>
+    <label for="cc_w">Body weight</label>
+    <div class="field-split">
+      <input id="cc_w" type="number" min="0.5" max="120" step="0.1" value="20" inputmode="decimal" autocomplete="off">
+      <select id="cc_unit" aria-label="Weight unit">
+        <option value="kg" selected>kg</option>
+        <option value="lb">lb</option>
+      </select>
+    </div>
+  </div>
+  <div class="row">
+    <div>
+      <label for="cc_act">Activity / life stage</label>
+      <select id="cc_act"><option value="1.2">Inactive / prone to weight gain</option><option value="1.6" selected>Neutered adult, normal activity</option><option value="1.8">Intact adult, normal activity</option><option value="2.0">Light work / long daily walks</option><option value="3.0">Moderate work / very active</option><option value="4.0">Heavy work, sled, herding, field trials</option><option value="3.0">Puppy under 4 months</option><option value="2.0">Puppy 4-12 months</option><option value="1.4">Senior (7+ years)</option><option value="0.8">Weight loss programme</option></select>
+    </div>
+    <div>
+      <label for="cc_density">Food energy density</label>
+      <select id="cc_density">
+        <option value="300">300 kcal / 100 g (light or wet-ish)</option>
+        <option value="350">350 kcal / 100 g</option>
+        <option value="380" selected>380 kcal / 100 g (typical dry)</option>
+        <option value="420">420 kcal / 100 g (rich or puppy)</option>
+      </select>
+      <p class="hint">Check the bag: kcal per kg &divide; 10 = kcal per 100 g.</p>
+    </div>
+  </div>
+  <div class="out" id="cc_out">
+    <div class="big" id="cc_kcal">-</div>
+    <p class="note" id="cc_sub" style="margin:2px 0 0">Daily maintenance calories (MER)</p>
+    <div class="kv">
+      <div><b id="cc_grams">-</b><span>dry food per day at the selected density</span></div>
+      <div><b id="cc_cups">-</b><span>cups per day (approx. 110 g per cup)</span></div>
+      <div><b id="cc_meals">-</b><span>per meal, split into 2 meals</span></div>
+      <div><b id="cc_treats">-</b><span>daily treat budget (10% rule)</span></div>
+      <div><b id="cc_water">-</b><span>typical daily water intake</span></div>
+      <div><b>70 &times; kg<sup>0.75</sup></b><span>resting energy requirement formula</span></div>
+    </div>
+    <div class="flag" id="cc_flag" hidden></div>
+  </div>
+</form>
+<p class="note" style="margin-top:10px">Working for a cat? Switch to the <a href="/pawcalorie/calculators/food-portion.html">food portion calculator</a>,
+or open any breed page below - each one is pre-filled with that breed's typical weight.</p>
+</section><div class="ad" data-ad-slot="home-mid" role="complementary" aria-label="Advertisement"><span>Advertisement</span></div><h2>Free calculators</h2>
+<div class="grid three">
+  <a class="card" href="/pawcalorie/calculators/chocolate-toxicity.html"><b>Chocolate toxicity</b><br><span class="note">How much chocolate is dangerous for your pet's weight, in mg/kg and grams.</span></a>
+  <a class="card" href="/pawcalorie/calculators/food-portion.html"><b>Food portion</b><br><span class="note">Daily grams, cups, meals and water for dogs and cats.</span></a>
+  <a class="card" href="/pawcalorie/calculators/dog-age.html"><b>Dog age</b><br><span class="note">Size-adjusted human years from the AKC/AVMA chart.</span></a>
+</div>
+<div class="grid three" style="margin-top:12px">
+  <a class="card" href="/pawcalorie/calculators/cat-age.html"><b>Cat age</b><br><span class="note">Cat years to human years, with life stages.</span></a>
+  <a class="card" href="/pawcalorie/breeds/"><b>All 53 breeds</b><br><span class="note">Feeding charts and calorie targets by breed.</span></a>
+  <a class="card" href="/pawcalorie/about.html"><b>How it works</b><br><span class="note">The formulas and sources behind every number.</span></a>
+</div><section class="directory">
+<h2>Breed calculators</h2>
+<p>Every page carries a calculator pre-filled to that breed, a feeding chart by weight, chocolate-risk data and breed-specific FAQs.</p>
+<div class="toolbar" data-breed-filter>
+  <input type="search" placeholder="Search a breed…" aria-label="Search breeds">
+  <select aria-label="Filter by species"><option value="all">Dogs &amp; cats</option><option value="dog">Dogs</option><option value="cat">Cats</option></select>
+  <span class="note" data-count style="align-self:center"></span>
+</div>
+<ul class="breeds"><li data-name="Labrador Retriever lab labs labrador" data-aliases="lab labs labrador" data-species="dog"><a href="/pawcalorie/breeds/labrador-retriever.html"><b>Labrador Retriever</b><span>25-36 kg &middot; 10-12 yr &middot; 1454 kcal/day</span></a></li><li data-name="Golden Retriever golden goldens" data-aliases="golden goldens" data-species="dog"><a href="/pawcalorie/breeds/golden-retriever.html"><b>Golden Retriever</b><span>25-34 kg &middot; 10-12 yr &middot; 1418 kcal/day</span></a></li><li data-name="French Bulldog frenchie frenchies french bull" data-aliases="frenchie frenchies french bull" data-species="dog"><a href="/pawcalorie/breeds/french-bulldog.html"><b>French Bulldog</b><span>8-13 kg &middot; 10-12 yr &middot; 653 kcal/day</span></a></li><li data-name="German Shepherd gsd alsatian german shepard" data-aliases="gsd alsatian german shepard" data-species="dog"><a href="/pawcalorie/breeds/german-shepherd.html"><b>German Shepherd</b><span>22-40 kg &middot; 9-13 yr &middot; 1471 kcal/day</span></a></li><li data-name="Pembroke Welsh Corgi corgi corgis welsh corgi" data-aliases="corgi corgis welsh corgi" data-species="dog"><a href="/pawcalorie/breeds/pembroke-welsh-corgi.html"><b>Pembroke Welsh Corgi</b><span>10-14 kg &middot; 12-15 yr &middot; 722 kcal/day</span></a></li><li data-name="Standard Poodle poodle standard poodle pudel" data-aliases="poodle standard poodle pudel" data-species="dog"><a href="/pawcalorie/breeds/standard-poodle.html"><b>Standard Poodle</b><span>20-32 kg &middot; 12-15 yr &middot; 1290 kcal/day</span></a></li><li data-name="Toy Poodle toy poodle teacup poodle" data-aliases="toy poodle teacup poodle" data-species="dog"><a href="/pawcalorie/breeds/toy-poodle.html"><b>Toy Poodle</b><span>2-4 kg &middot; 14-18 yr &middot; 255 kcal/day</span></a></li><li data-name="Beagle beagles" data-aliases="beagles" data-species="dog"><a href="/pawcalorie/breeds/beagle.html"><b>Beagle</b><span>9-11 kg &middot; 12-15 yr &middot; 630 kcal/day</span></a></li><li data-name="English Bulldog bulldog british bulldog" data-aliases="bulldog british bulldog" data-species="dog"><a href="/pawcalorie/breeds/english-bulldog.html"><b>English Bulldog</b><span>18-25 kg &middot; 8-10 yr &middot; 1118 kcal/day</span></a></li><li data-name="Yorkshire Terrier yorkie yorkies" data-aliases="yorkie yorkies" data-species="dog"><a href="/pawcalorie/breeds/yorkshire-terrier.html"><b>Yorkshire Terrier</b><span>2-3.2 kg &middot; 13-16 yr &middot; 229 kcal/day</span></a></li><li data-name="Dachshund wiener dog sausage dog doxie" data-aliases="wiener dog sausage dog doxie" data-species="dog"><a href="/pawcalorie/breeds/dachshund.html"><b>Dachshund</b><span>5-15 kg &middot; 12-16 yr &middot; 630 kcal/day</span></a></li><li data-name="Shih Tzu shitzu shih tzus" data-aliases="shitzu shih tzus" data-species="dog"><a href="/pawcalorie/breeds/shih-tzu.html"><b>Shih Tzu</b><span>4-7.5 kg &middot; 10-16 yr &middot; 416 kcal/day</span></a></li><li data-name="Pomeranian pom poms" data-aliases="pom poms" data-species="dog"><a href="/pawcalorie/breeds/pomeranian.html"><b>Pomeranian</b><span>1.8-3.5 kg &middot; 12-16 yr &middot; 233 kcal/day</span></a></li><li data-name="Chihuahua chi chihuahuas" data-aliases="chi chihuahuas" data-species="dog"><a href="/pawcalorie/breeds/chihuahua.html"><b>Chihuahua</b><span>1.5-3 kg &middot; 14-18 yr &middot; 206 kcal/day</span></a></li><li data-name="Maltese maltese dog" data-aliases="maltese dog" data-species="dog"><a href="/pawcalorie/breeds/maltese.html"><b>Maltese</b><span>2.5-4 kg &middot; 12-15 yr &middot; 271 kcal/day</span></a></li><li data-name="Siberian Husky husky huskies" data-aliases="husky huskies" data-species="dog"><a href="/pawcalorie/breeds/siberian-husky.html"><b>Siberian Husky</b><span>16-27 kg &middot; 12-14 yr &middot; 1118 kcal/day</span></a></li><li data-name="Border Collie border collies" data-aliases="border collies" data-species="dog"><a href="/pawcalorie/breeds/border-collie.html"><b>Border Collie</b><span>14-20 kg &middot; 12-15 yr &middot; 938 kcal/day</span></a></li><li data-name="Australian Shepherd aussie aussies" data-aliases="aussie aussies" data-species="dog"><a href="/pawcalorie/breeds/australian-shepherd.html"><b>Australian Shepherd</b><span>16-32 kg &middot; 12-15 yr &middot; 1214 kcal/day</span></a></li><li data-name="Rottweiler rottie rottweilers" data-aliases="rottie rottweilers" data-species="dog"><a href="/pawcalorie/breeds/rottweiler.html"><b>Rottweiler</b><span>36-60 kg &middot; 8-10 yr &middot; 2042 kcal/day</span></a></li><li data-name="Doberman Pinscher doberman dobermann dobie" data-aliases="doberman dobermann dobie" data-species="dog"><a href="/pawcalorie/breeds/doberman-pinscher.html"><b>Doberman Pinscher</b><span>27-45 kg &middot; 10-12 yr &middot; 1646 kcal/day</span></a></li><li data-name="Boxer boxers" data-aliases="boxers" data-species="dog"><a href="/pawcalorie/breeds/boxer.html"><b>Boxer</b><span>25-32 kg &middot; 10-12 yr &middot; 1382 kcal/day</span></a></li><li data-name="Bernese Mountain Dog berner bernese" data-aliases="berner bernese" data-species="dog"><a href="/pawcalorie/breeds/bernese-mountain-dog.html"><b>Bernese Mountain Dog</b><span>36-52 kg &middot; 7-10 yr &middot; 1913 kcal/day</span></a></li><li data-name="Great Dane dane great danes" data-aliases="dane great danes" data-species="dog"><a href="/pawcalorie/breeds/great-dane.html"><b>Great Dane</b><span>50-79 kg &middot; 7-10 yr &middot; 2549 kcal/day</span></a></li><li data-name="Miniature Schnauzer schnauzer mini schnauzer" data-aliases="schnauzer mini schnauzer" data-species="dog"><a href="/pawcalorie/breeds/miniature-schnauzer.html"><b>Miniature Schnauzer</b><span>5-9 kg &middot; 12-15 yr &middot; 482 kcal/day</span></a></li><li data-name="Cavalier King Charles Spaniel cavalier cavaliers" data-aliases="cavalier cavaliers" data-species="dog"><a href="/pawcalorie/breeds/cavalier-king-charles-spaniel.html"><b>Cavalier King Charles Spaniel</b><span>5.5-8 kg &middot; 9-14 yr &middot; 469 kcal/day</span></a></li><li data-name="Cocker Spaniel cocker cockers" data-aliases="cocker cockers" data-species="dog"><a href="/pawcalorie/breeds/cocker-spaniel.html"><b>Cocker Spaniel</b><span>11-15 kg &middot; 10-14 yr &middot; 767 kcal/day</span></a></li><li data-name="Jack Russell Terrier jack russell jrt parson russell" data-aliases="jack russell jrt parson russell" data-species="dog"><a href="/pawcalorie/breeds/jack-russell-terrier.html"><b>Jack Russell Terrier</b><span>6-8 kg &middot; 13-16 yr &middot; 482 kcal/day</span></a></li><li data-name="Bichon Frise bichon" data-aliases="bichon" data-species="dog"><a href="/pawcalorie/breeds/bichon-frise.html"><b>Bichon Frise</b><span>5-8 kg &middot; 14-16 yr &middot; 456 kcal/day</span></a></li><li data-name="Samoyed sammy samoyeds" data-aliases="sammy samoyeds" data-species="dog"><a href="/pawcalorie/breeds/samoyed.html"><b>Samoyed</b><span>20-30 kg &middot; 12-14 yr &middot; 1252 kcal/day</span></a></li><li data-name="Pug pugs" data-aliases="pugs" data-species="dog"><a href="/pawcalorie/breeds/pug.html"><b>Pug</b><span>6-8 kg &middot; 12-15 yr &middot; 482 kcal/day</span></a></li><li data-name="Shetland Sheepdog sheltie shelties" data-aliases="sheltie shelties" data-species="dog"><a href="/pawcalorie/breeds/shetland-sheepdog.html"><b>Shetland Sheepdog</b><span>7-11 kg &middot; 12-14 yr &middot; 582 kcal/day</span></a></li><li data-name="Belgian Malinois malinois maligators" data-aliases="malinois maligators" data-species="dog"><a href="/pawcalorie/breeds/belgian-malinois.html"><b>Belgian Malinois</b><span>20-36 kg &middot; 12-14 yr &middot; 1363 kcal/day</span></a></li><li data-name="Cane Corso corso italian mastiff" data-aliases="corso italian mastiff" data-species="dog"><a href="/pawcalorie/breeds/cane-corso.html"><b>Cane Corso</b><span>40-50 kg &middot; 9-12 yr &middot; 1946 kcal/day</span></a></li><li data-name="English Springer Spaniel springer springer spaniel" data-aliases="springer springer spaniel" data-species="dog"><a href="/pawcalorie/breeds/english-springer-spaniel.html"><b>English Springer Spaniel</b><span>20-25 kg &middot; 12-14 yr &middot; 1157 kcal/day</span></a></li><li data-name="Vizsla vizslas hungarian pointer" data-aliases="vizslas hungarian pointer" data-species="dog"><a href="/pawcalorie/breeds/vizsla.html"><b>Vizsla</b><span>20-30 kg &middot; 12-14 yr &middot; 1252 kcal/day</span></a></li><li data-name="Dalmatian dalmatians dalmatian dog" data-aliases="dalmatians dalmatian dog" data-species="dog"><a href="/pawcalorie/breeds/dalmatian.html"><b>Dalmatian</b><span>18-32 kg &middot; 11-13 yr &middot; 1252 kcal/day</span></a></li><li data-name="Alaskan Malamute malamute malamutes" data-aliases="malamute malamutes" data-species="dog"><a href="/pawcalorie/breeds/alaskan-malamute.html"><b>Alaskan Malamute</b><span>34-45 kg &middot; 10-14 yr &middot; 1765 kcal/day</span></a></li><li data-name="Miniature Poodle mini poodle moyen poodle" data-aliases="mini poodle moyen poodle" data-species="dog"><a href="/pawcalorie/breeds/miniature-poodle.html"><b>Miniature Poodle</b><span>5-8 kg &middot; 14-17 yr &middot; 456 kcal/day</span></a></li><li data-name="West Highland White Terrier westie westies" data-aliases="westie westies" data-species="dog"><a href="/pawcalorie/breeds/west-highland-white-terrier.html"><b>West Highland White Terrier</b><span>6-9 kg &middot; 13-15 yr &middot; 508 kcal/day</span></a></li><li data-name="Saint Bernard st bernard saint bernards" data-aliases="st bernard saint bernards" data-species="dog"><a href="/pawcalorie/breeds/saint-bernard.html"><b>Saint Bernard</b><span>54-82 kg &middot; 8-10 yr &middot; 2652 kcal/day</span></a></li><li data-name="Corgi Mix corgi crossbreed corgi mix" data-aliases="corgi crossbreed corgi mix" data-species="dog"><a href="/pawcalorie/breeds/pembroke-corgi-mix.html"><b>Corgi Mix</b><span>9-15 kg &middot; 12-15 yr &middot; 722 kcal/day</span></a></li><li data-name="Domestic Shorthair dsh tabby moggie house cat" data-aliases="dsh tabby moggie house cat" data-species="cat"><a href="/pawcalorie/breeds/domestic-shorthair.html"><b>Domestic Shorthair</b><span>3.5-5 kg &middot; 13-17 yr &middot; 249 kcal/day</span></a></li><li data-name="Maine Coon maine coons coon cat" data-aliases="maine coons coon cat" data-species="cat"><a href="/pawcalorie/breeds/maine-coon.html"><b>Maine Coon</b><span>4.5-8 kg &middot; 12-15 yr &middot; 332 kcal/day</span></a></li><li data-name="Ragdoll ragdolls" data-aliases="ragdolls" data-species="cat"><a href="/pawcalorie/breeds/ragdoll.html"><b>Ragdoll</b><span>4.5-9 kg &middot; 12-15 yr &middot; 352 kcal/day</span></a></li><li data-name="Siamese siamese cat siameses" data-aliases="siamese cat siameses" data-species="cat"><a href="/pawcalorie/breeds/siamese.html"><b>Siamese</b><span>2.5-4.5 kg &middot; 12-16 yr &middot; 215 kcal/day</span></a></li><li data-name="Persian persians persian cat" data-aliases="persians persian cat" data-species="cat"><a href="/pawcalorie/breeds/persian.html"><b>Persian</b><span>3-6 kg &middot; 12-16 yr &middot; 260 kcal/day</span></a></li><li data-name="British Shorthair british shorthairs bsh" data-aliases="british shorthairs bsh" data-species="cat"><a href="/pawcalorie/breeds/british-shorthair.html"><b>British Shorthair</b><span>4-8 kg &middot; 12-16 yr &middot; 322 kcal/day</span></a></li><li data-name="Bengal bengals bengal cat" data-aliases="bengals bengal cat" data-species="cat"><a href="/pawcalorie/breeds/bengal.html"><b>Bengal</b><span>4-7 kg &middot; 12-16 yr &middot; 302 kcal/day</span></a></li><li data-name="Scottish Fold scottish folds" data-aliases="scottish folds" data-species="cat"><a href="/pawcalorie/breeds/scottish-fold.html"><b>Scottish Fold</b><span>3-6 kg &middot; 11-14 yr &middot; 260 kcal/day</span></a></li><li data-name="Sphynx sphynxes hairless cat" data-aliases="sphynxes hairless cat" data-species="cat"><a href="/pawcalorie/breeds/sphynx.html"><b>Sphynx</b><span>3-5.5 kg &middot; 12-14 yr &middot; 249 kcal/day</span></a></li><li data-name="Abyssinian abys abyssinians" data-aliases="abys abyssinians" data-species="cat"><a href="/pawcalorie/breeds/abyssinian.html"><b>Abyssinian</b><span>3-5 kg &middot; 12-15 yr &middot; 238 kcal/day</span></a></li><li data-name="Russian Blue russian blues" data-aliases="russian blues" data-species="cat"><a href="/pawcalorie/breeds/russian-blue.html"><b>Russian Blue</b><span>3-5 kg &middot; 15-20 yr &middot; 238 kcal/day</span></a></li><li data-name="Norwegian Forest Cat wegie skogkatt" data-aliases="wegie skogkatt" data-species="cat"><a href="/pawcalorie/breeds/norwegian-forest-cat.html"><b>Norwegian Forest Cat</b><span>4.5-8 kg &middot; 12-16 yr &middot; 332 kcal/day</span></a></li></ul>
+</section><h2>How the numbers are calculated</h2>
+<p>Calories come from the resting energy requirement, <strong>RER = 70 &times; body weight in kg<sup>0.75</sup></strong>, multiplied by a life-stage
+factor published in small-animal nutrition guidelines (1.2 inactive, 1.6 neutered adult, 1.8 intact adult, 2.0-4.0 working, 0.8 weight loss).
+That number is then divided by the food's energy density to give grams.</p>
+<p>Chocolate risk uses methylxanthine concentrations from the Merck Veterinary Manual and the clinical thresholds used by poison control
+services: 20 mg/kg for mild signs, 40-50 mg/kg for heart effects, 60 mg/kg for seizures. Age estimates follow the AKC chart based on AVMA
+guidance; cats follow the AAFP-style curve.</p><div class="ad" data-ad-slot="home-bottom" role="complementary" aria-label="Advertisement"><span>Advertisement</span></div><h2>Frequently asked questions</h2><div class="faq"><details open><summary>How many calories should my dog eat?</summary><div class="a">Use RER = 70 x body weight in kg^0.75, then multiply by a life-stage factor: about 1.2 for an inactive or overweight-prone dog, 1.6 for a neutered adult, 1.8 for an intact adult, 2.0-3.0 for working dogs, 0.8 for weight loss. A 20 kg neutered dog therefore needs roughly 1,060 kcal a day. The calculator above does it for your exact weight.</div></details><details><summary>How do I measure food without a scale?</summary><div class="a">You can use cups, but a kitchen scale is much more consistent: one cup of dry food can weigh anywhere from 90 to 130 g depending on the kibble, which is a 30% error in calories. Weigh the first few portions to calibrate your scoop, then use the scoop.</div></details><details><summary>How much chocolate is toxic to a dog?</summary><div class="a">Mild signs begin near 20 mg of methylxanthines per kg of body weight - about 9 g of milk chocolate per kg, or 3.7 g of dark chocolate per kg. Seizures become a risk at 60 mg/kg. A 5 kg dog is in trouble after about 18 g of dark chocolate; a 30 kg dog needs roughly 110 g.</div></details><details><summary>Is the 7 dog years rule true?</summary><div class="a">No. Dogs age fastest in their first two years (about 15 and then 24 human years), and after that small breeds add about 4 years per calendar year while giant breeds add about 7. The size-adjusted AKC/AVMA chart on the dog age page is the current standard.</div></details><details><summary>Are these calculators veterinary advice?</summary><div class="a">No. They implement published formulas and breed standards and are a starting point for portioning. Your vet can assess body condition, health conditions and diet choice. Never delay a call to a vet or poison hotline because of a number from a website.</div></details></div><p class="note">We are independent and readers-supported: some outbound links are affiliate links, which cost you nothing.</p></div></main>
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <b>PawCalorie</b>
+        <p class="note">Calorie, feeding and safety calculators for dogs and cats. Free tools built on published veterinary formulas and breed standards.</p>
+        <p class="note"><strong>Not veterinary advice.</strong> Estimates only - your vet knows your animal. If a pet may have eaten chocolate or another toxin, call your vet or a pet poison helpline immediately.</p>
+      </div>
+      <div>
+        <b>Calculators</b>
+        <p class="note"><a href="/pawcalorie/calculators/chocolate-toxicity.html">Chocolate toxicity</a><br>
+        <a href="/pawcalorie/calculators/dog-age.html">Dog age in human years</a><br>
+        <a href="/pawcalorie/calculators/cat-age.html">Cat age in human years</a><br>
+        <a href="/pawcalorie/calculators/food-portion.html">Daily food portion</a></p>
+      </div>
+      <div>
+        <b>Site</b>
+        <p class="note"><a href="/pawcalorie/breeds/">All breeds</a><br>
+        <a href="/pawcalorie/about.html">About &amp; sources</a><br>
+        <a href="/pawcalorie/privacy.html">Privacy &amp; cookies</a><br>
+        <a href="/pawcalorie/contact.html">Contact</a></p>
+      </div>
+    </div>
+    <p class="note" style="margin-top:22px">&copy; 2026 PawCalorie. Independent pet nutrition tools. Some links may be affiliate links.</p>
+  </div>
+</footer>
+<script src="/pawcalorie/assets/app.js" defer></script>
+</body>
+</html>
