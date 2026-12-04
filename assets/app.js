@@ -126,7 +126,9 @@
   /* ---- breed search filter ---- */
   document.querySelectorAll("[data-breed-filter]").forEach(function(box){
     var input=box.querySelector("input"), sel=box.querySelector("select");
-    var items=box.querySelectorAll("[data-name]");
+    /* the toolbar and the breed list are siblings: look in the container that holds both */
+    var scope=box.parentElement||box;
+    var items=scope.querySelectorAll("[data-name]");
     function apply(){
       var q=(input&&input.value||"").toLowerCase().trim();
       var s=sel&&sel.value||"all";
