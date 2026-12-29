@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Editorial &amp; Calculation Methodology | PawCalorie</title>
+<meta name="description" content="The formulas, life-stage factors, sources and editorial process behind every PawCalorie calculator and guide, with a worked example and update log.">
+<link rel="canonical" href="https://pawcalorie.dynv6.net/methodology.html">
+<meta name="theme-color" content="#0f6b4f">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PawCalorie">
+<meta property="og:title" content="Editorial &amp; Calculation Methodology | PawCalorie">
+<meta property="og:description" content="The formulas, life-stage factors, sources and editorial process behind every PawCalorie calculator and guide, with a worked example and update log.">
+<meta property="og:url" content="https://pawcalorie.dynv6.net/methodology.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Editorial &amp; Calculation Methodology | PawCalorie">
+<meta name="twitter:description" content="The formulas, life-stage factors, sources and editorial process behind every PawCalorie calculator and guide, with a worked example and update log.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css?v=f958c4a5">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3477111414429095" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Editorial & Calculation Methodology","description":"The formulas, life-stage factors, sources and editorial process behind every PawCalorie calculator and guide, with a worked example and update log.","url":"https://pawcalorie.dynv6.net/methodology.html","dateModified":"2026-12-29","inLanguage":"en","publisher":{"@type":"Organization","name":"PawCalorie","url":"https://pawcalorie.dynv6.net/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://pawcalorie.dynv6.net/"},{"@type":"ListItem","position":2,"name":"Editorial & Calculation Methodology","item":"https://pawcalorie.dynv6.net/methodology.html"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="/"><span class="mark" aria-hidden="true">&#9679;</span>PawCalorie</a>
+    <nav class="top" aria-label="Main">
+      <a href="/breeds/">Breeds</a><a href="/calculators/">Calculators</a><a href="/guides/">Guides</a><a href="/about.html">About</a>
+    </nav>
+  </div>
+</header>
+<div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> &rsaquo; Editorial &amp; methodology</nav>
+<article>
+<p class="kicker">Transparency</p>
+<h1>Editorial &amp; Calculation Methodology</h1>
+<p class="lede">This page documents how PawCalorie's guides are produced, the exact formulas and assumptions behind every calculator, the sources they come from, and how we correct mistakes. It is written so that anyone can reproduce our numbers independently.</p>
+<p class="article-meta">Last updated and reviewed <time datetime="2026-12-29">December 29, 2026</time> &middot; <a href="/about.html">About the team</a> &middot; <a href="/contact.html">Report an error</a></p>
+
+<nav class="guide-toc" aria-label="On this page">
+  <b>On this page</b>
+  <ol>
+    <li><a href="#editorial">Editorial standards and review process</a></li>
+    <li><a href="#energy">Energy formulas (RER, MER and life-stage factors)</a></li>
+    <li><a href="#food">Food conversion: grams, cups, treats and water</a></li>
+    <li><a href="#chocolate">Chocolate toxicity</a></li>
+    <li><a href="#age">Age calculators</a></li>
+    <li><a href="#breed">Breed weight, height and lifespan ranges</a></li>
+    <li><a href="#example">Worked example</a></li>
+    <li><a href="#limits">Limitations and scope</a></li>
+    <li><a href="#updates">Review log and sources</a></li>
+  </ol>
+</nav>
+
+<h2 id="editorial">Editorial standards and review process</h2>
+<ul class="clean">
+<li><strong>Sources:</strong> we prefer primary guidance from the WSAVA Global Nutrition Committee, AAHA, AAFCO, FDA, FEDIAF and the Merck Veterinary Manual. Every guide ends with a source list linking to the original documents.</li>
+<li><strong>Writing and AI assistance:</strong> content is drafted and structured with the help of AI writing tools under an editor's direction. An editor reviews every article and calculator against the primary sources before publication — checking numbers, definitions, caveats and links — and takes responsibility for the final text.</li>
+<li><strong>No fabricated expertise:</strong> we do not invent veterinarians, credentials, patient stories, reviews, testimonials or personal experience. Where content relies on published guidance, we say so. We do not use a veterinarian's name or a fake author byline to imply an endorsement we do not have.</li>
+<li><strong>Updates:</strong> guides are dated with a publication and last-reviewed date. When guidance changes, we revise the page and date. A correction reported by a reader is checked against the source and fixed.</li>
+<li><strong>Advertising separation:</strong> advertising (Google AdSense) and affiliate links are separated from editorial content. They do not influence formulas, rankings or conclusions; see <a href="/about.html">how the site is funded</a>.</li>
+<li><strong>Scope:</strong> content is general education for healthy pets. It is not veterinary medical advice.</li>
+</ul>
+
+<h2 id="energy">Energy formulas (RER, MER and life-stage factors)</h2>
+<p><strong>Resting energy requirement (RER):</strong></p>
+<div class="callout"><strong>RER (kcal/day) = 70 &times; body weight in kg<sup>0.75</sup></strong><br>An alternative linear approximation, RER = 30 &times; kg + 70, is sometimes used for animals between roughly 2 and 45 kg. The calculators use the exponential form for all weights.</div>
+<p><strong>Maintenance energy requirement (MER) = RER &times; life-stage factor.</strong> The factors used in the calculators follow the life-stage table in the 2021 AAHA Nutrition and Weight Management Guidelines:</p>
+<div class="tablewrap"><table>
+<thead><tr><th>Life stage / activity</th><th>Dog factor used</th><th>Cat factor used</th></tr></thead>
+<tbody>
+<tr><td>Inactive / weight-gain prone</td><td>1.2</td><td>1.0 (indoor/inactive) or 1.2 (neutered adult)</td></tr>
+<tr><td>Neutered adult, normal activity</td><td>1.6 (default)</td><td>1.2 (default)</td></tr>
+<tr><td>Intact adult, normal activity</td><td>1.8</td><td>1.4</td></tr>
+<tr><td>Light work / long daily walks</td><td>2.0</td><td>1.6 (active / outdoor)</td></tr>
+<tr><td>Moderate work / very active</td><td>3.0</td><td>—</td></tr>
+<tr><td>Very active working dog / sport</td><td>4.0</td><td>—</td></tr>
+<tr><td>Puppy under 4 months / kitten</td><td>3.0</td><td>2.5</td></tr>
+<tr><td>Puppy 4–12 months</td><td>2.0</td><td>—</td></tr>
+<tr><td>Senior</td><td>1.4 (dog, 7+ years)</td><td>1.1 (cat, 11+ years)</td></tr>
+<tr><td>Weight loss (use target weight)</td><td>1.0</td><td>0.8</td></tr>
+</tbody></table></div>
+<p class="note">The single values used by the calculator sit inside AAHA's published ranges (for example, neutered adult dogs 1.4–1.6; intact adults 1.6–1.8; dogs' work: light 1.6–2.0, moderate 2.0–5.0, heavy 5.0–11.0; growth under 4 months 3.0 and 4 months+ 2.0; cats' growth 2.5). AAHA cautions that these are general starting estimates and that individual pets vary; WSAVA notes variation of up to about 50% above or below a starting estimate and advises adjusting every two weeks initially. Our highest preset (4.0) sits inside AAHA's moderate-work range; a dog in genuinely heavy work (sled racing, field trials, herding all day) may need 5.0–11.0 &times; RER and should be planned with a veterinarian or performance nutritionist, while a sedentary indoor dog may need the lower end. Always adjust by body condition and weight trend.</p>
+<p><strong>Weight loss:</strong> calories are calculated from the <em>target</em> weight using the factor above. AAHA's weight-reduction guidance gives 1.0 &times; RER for dogs and 0.8 &times; RER for cats at ideal weight, and advises reducing calories by 10–20% if loss is slower than desired, never below 60% of the target-weight RER without specialist referral. Our <a href="/guides/dog-weight-loss-plan.html">dog weight-loss guide</a> and <a href="/guides/cat-calorie-guide.html">cat guide</a> show the full method.</p>
+
+<h2 id="food">Food conversion: grams, cups, treats and water</h2>
+<ul class="clean">
+<li><strong>Energy density:</strong> kcal per 100 g = kcal ME/kg &divide; 10. If the label states kcal per cup or can, that value is used directly.</li>
+<li><strong>Grams per day:</strong> daily kcal &divide; (kcal per 100 g) &times; 100.</li>
+<li><strong>Cups:</strong> the calculator assumes one 8 oz (240 ml) cup of dry food weighs about 110 g. This is an approximation: depending on kibble size and density a cup can weigh roughly 90–130 g. We recommend weighing food on a kitchen scale. The "kcal per cup" figure on a label is the most accurate basis when available.</li>
+<li><strong>Treat budget:</strong> 10% of the daily calorie target, following WSAVA's treat guidance (treats should make up less than 10% of daily calories).</li>
+<li><strong>Water:</strong> shown as a rough range of 50–60 ml per kg per day (including water in food) for typical healthy pets. It is an estimate only; water needs vary with diet, weather, activity and disease. Wet food contains roughly 75–78% water compared with about 10–12% in dry food (FDA).</li>
+<li><strong>Rounding:</strong> results are rounded to whole kcal and grams; cups to one decimal place. Rounding differences of a few grams are not significant.</li>
+</ul>
+
+<h2 id="chocolate">Chocolate toxicity</h2>
+<p>The calculator estimates the methylxanthine (theobromine + caffeine) dose from the amount and type of chocolate eaten:</p>
+<div class="callout"><strong>mg methylxanthines = grams of chocolate &divide; 28.35 &times; mg per ounce for that chocolate type</strong><br><strong>Dose (mg/kg) = mg methylxanthines &divide; body weight in kg</strong></div>
+<div class="tablewrap"><table>
+<thead><tr><th>Chocolate type</th><th>Methylxanthines per ounce</th><th>Threshold</th><th>Approx. dose</th></tr></thead>
+<tbody>
+<tr><td>White chocolate</td><td>1.1 mg</td><td>Mild signs</td><td>20 mg/kg</td></tr>
+<tr><td>Milk chocolate</td><td>64 mg</td><td>Heart effects</td><td>40–50 mg/kg</td></tr>
+<tr><td>Semisweet / dark chocolate</td><td>155 mg</td><td>Seizures</td><td>&ge; 60 mg/kg</td></tr>
+<tr><td>Unsweetened baking chocolate</td><td>440 mg</td><td colspan="2">Oral LD<sub>50</sub> in dogs is reported at 100–200 mg/kg for theobromine or caffeine</td></tr>
+<tr><td>Cocoa powder (dry)</td><td>807 mg</td><td colspan="2">Clinical signs usually begin within 6–12 hours</td></tr>
+</tbody></table></div>
+<p>Methylxanthine concentrations are from the Merck Veterinary Manual (Chocolate Toxicosis in Animals). The dose thresholds (mild signs around 20 mg/kg, cardiac effects at 40–50 mg/kg, seizures at &ge; 60 mg/kg) are the clinical thresholds reported by Merck and used by poison control services. The calculator assumes the amount given is the chocolate itself; filled chocolates, baked goods and cocoa-mulch exposures can be harder to estimate and should be treated conservatively. Chocolate is also high in fat and can trigger pancreatitis below the toxic dose.</p>
+<p class="note">This calculator is not a diagnosis or a substitute for contacting a veterinarian or poison control. If a pet ate chocolate, call your vet or a pet poison helpline immediately.</p>
+
+<h2 id="age">Age calculators</h2>
+<p><strong>Dogs</strong> follow the size-adjusted chart used by the American Kennel Club and based on AVMA guidance: the first year equals about 15 human years, the second brings the total to 24, and each further year adds about 4 (small, &le;9.07 kg / 20 lb), 5 (medium, &le;22.68 kg / 50 lb), 6 (large, &le;45.36 kg / 100 lb) or 7 (giant, &gt;45.36 kg) human years. Giants start slightly slower (12 at year 1, 22 at year 2 in this calculator's table).</p>
+<p><strong>Cats</strong> use the standard feline curve: about 15 human years at age 1, 24 at age 2, then about 4 human years per calendar year. Life-stage labels: kitten (under 1), junior adult (1–2), prime adult (3–6), mature (7–10), senior (11+).</p>
+<p>These are population-style rules of thumb; published charts differ by a year or two and individual ageing depends on breed, size, genetics and care. They are not a biological measurement.</p>
+
+<h2 id="breed">Breed weight, height and lifespan ranges</h2>
+<p>Breed pages show rounded typical adult ranges compiled from breed registry standards (American Kennel Club, F&eacute;d&eacute;ration Cynologique Internationale) and major breed-club references. A breed range is a population summary, not a target for any individual: healthy adults of the same breed can fall outside the range, and mixed breeds inherit traits from several breeds. The pre-filled calculator uses the midpoint of the range as a starting point — always enter your own pet's measured weight.</p>
+
+<h2 id="example">Worked example</h2>
+<p>A 20 kg neutered adult dog on a dry food providing 380 kcal per 100 g:</p>
+<ol class="clean">
+<li>20<sup>0.75</sup> = 9.457</li>
+<li>RER = 70 &times; 9.457 = <strong>662 kcal/day</strong></li>
+<li>MER = 662 &times; 1.6 = <strong>1,059 kcal/day</strong></li>
+<li>Food = 1,059 &divide; 380 &times; 100 = <strong>279 g/day</strong></li>
+<li>Cups (approximate, 110 g/cup) = 279 &divide; 110 = <strong>2.5 cups/day</strong></li>
+<li>Treat budget (10%) = <strong>106 kcal/day</strong></li>
+<li>Rough water range = 20 kg &times; 50–60 ml = <strong>1.0–1.2 L/day</strong></li>
+</ol>
+<p>The same calculation is shown interactively in the <a href="/calculators/food-portion.html">food portion calculator</a>. The calculator displays a warning if an entered weight falls outside the chosen breed's typical adult range.</p>
+
+<h2 id="limits">Limitations and scope</h2>
+<ul class="clean">
+<li>Calculators are designed for <strong>healthy pets</strong>. Pregnancy, lactation, growth in large and giant breeds, kidney disease, diabetes, pancreatitis, cancer, heart disease, thyroid disease, food allergy and prescription diets all require individual veterinary assessment.</li>
+<li>An estimate can be wrong for an individual by up to about 50% (WSAVA). Use weight and body condition score trends to adjust.</li>
+<li>Chocolate dose calculations cannot account for individual sensitivity, other ingredients in the product, or how much was actually absorbed.</li>
+<li>We are not a veterinary practice, do not provide advice about a specific animal, and cannot answer emergency questions.</li>
+</ul>
+
+<h2 id="updates">Review log and sources</h2>
+<ul class="clean">
+<li><strong>2026-12-29:</strong> Site-wide content review. Added 12 original in-depth guides on calorie formulas, body condition scoring, pet food labels, treats and toxic foods, weight loss, cats, puppies, seniors, wet vs dry food, energy needs by size, food transitions and multi-pet feeding; added this methodology page, an expanded About page, Terms of Use and a revised Privacy Policy; fixed template wording errors on breed pages; removed empty advertising placeholders and repeated affiliate blocks from breed pages; updated sitemap and review dates.</li>
+<li><strong>2026-12-05:</strong> Initial launch of calculators and breed pages.</li>
+</ul>
+<div class="sources">
+<h3>Primary sources used across the site</h3>
+<ul>
+<li>AAHA. <a href="https://www.aaha.org/resources/2021-aaha-nutrition-and-weight-management-guidelines/home/" rel="noopener" target="_blank">2021 AAHA Nutrition and Weight Management Guidelines for Dogs and Cats</a>.</li>
+<li>AAHA. <a href="https://www.aaha.org/resources/2023-aaha-senior-care-guidelines-for-dogs-and-cats/" rel="noopener" target="_blank">2023 AAHA Senior Care Guidelines for Dogs and Cats</a>.</li>
+<li>WSAVA Global Nutrition Committee. <a href="https://wsava.org/global-guidelines/global-nutrition-guidelines/" rel="noopener" target="_blank">Global Nutrition Guidelines and Nutritional Toolkit</a>.</li>
+<li>AAFCO. <a href="https://www.aafco.org/consumers/understanding-pet-food/" rel="noopener" target="_blank">Understanding Pet Food</a>.</li>
+<li>U.S. FDA. <a href="https://www.fda.gov/animal-veterinary/animal-health-literacy/complete-and-balanced-pet-food" rel="noopener" target="_blank">&ldquo;Complete and Balanced&rdquo; Pet Food</a>.</li>
+<li>Merck Veterinary Manual. <a href="https://www.merckvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals" rel="noopener" target="_blank">Chocolate Toxicosis in Animals</a>.</li>
+<li>FEDIAF. <a href="https://europeanpetfood.org/self-regulation/nutritional-guidelines/" rel="noopener" target="_blank">Nutritional Guidelines for Complete and Complementary Pet Food for Cats and Dogs</a>.</li>
+</ul>
+</div>
+<p class="note">Spotted something wrong? Please email <a href="mailto:tehygh@gmail.com">tehygh@gmail.com</a> with the page URL and what seems incorrect.</p>
+</article>
+</div>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <b>PawCalorie</b>
+        <p class="note">Calorie, feeding and safety calculators for dogs and cats, built on published veterinary formulas and breed standards.</p>
+        <p class="note"><strong>Not veterinary advice.</strong> Estimates only - your vet knows your animal. If a pet may have eaten chocolate or another toxin, call your vet or a pet poison helpline immediately.</p>
+      </div>
+      <div>
+        <b>Calculators</b>
+        <p class="note"><a href="/calculators/food-portion.html">Daily food portion</a><br>
+        <a href="/calculators/chocolate-toxicity.html">Chocolate toxicity</a><br>
+        <a href="/calculators/dog-age.html">Dog age in human years</a><br>
+        <a href="/calculators/cat-age.html">Cat age in human years</a><br>
+        <a href="/calculators/">All calculators</a></p>
+      </div>
+      <div>
+        <b>Guides</b>
+        <p class="note"><a href="/guides/">All guides</a><br>
+        <a href="/guides/dog-cat-calorie-formula.html">Calorie formulas (RER &amp; MER)</a><br>
+        <a href="/guides/body-condition-score.html">Body condition score</a><br>
+        <a href="/guides/how-to-read-pet-food-label.html">How to read a pet food label</a><br>
+        <a href="/guides/treats-and-toxic-foods.html">Treats &amp; toxic foods</a><br>
+        <a href="/guides/dog-weight-loss-plan.html">Dog weight-loss plan</a></p>
+      </div>
+      <div>
+        <b>Site</b>
+        <p class="note"><a href="/breeds/">All breeds</a><br>
+        <a href="/about.html">About PawCalorie</a><br>
+        <a href="/methodology.html">Editorial &amp; methodology</a><br>
+        <a href="/privacy.html">Privacy &amp; cookies</a><br>
+        <a href="/terms.html">Terms of use</a><br>
+        <a href="/contact.html">Contact</a></p>
+      </div>
+    </div>
+    <p class="note" style="margin-top:22px">&copy; 2026 PawCalorie. Independent pet nutrition tools. Advertising is served by Google AdSense; some outbound links are affiliate links, disclosed in the <a href="/privacy.html">privacy policy</a>.</p>
+  </div>
+</footer>
+<script src="/assets/app.js?v=20576acc" defer></script>
+</body>
+</html>
